@@ -1,8 +1,10 @@
-#  A chatbot as a friend
+Markdown
+
+# A chatbot as a friend
 
 Building AI course project
 
-##Summary
+## Summary
 
 A short guide on setting healthy limits when using an AI chatbot as a companion. It covers why AI cannot replace real friends, uses a simple `check_boundary()` example, and lists key risks and next steps.
 
