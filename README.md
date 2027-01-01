@@ -6,7 +6,11 @@ Markdown
 
 ## Summary
 
-A short guide on setting healthy limits when using an AI chatbot as a companion. It covers why AI cannot replace real friends, uses a simple `check_boundary()` example, and lists key risks and next steps.
+This Building AI course project, A chatbot as a friend, is about what happens when people treat an AI chat bot like a real friend. A chat bot can answer questions and sound polite, yet it has no real feelings, cannot truly care back, and cannot replace real friends, family, or mental health support. To make this idea concrete, I replaced old starter code with a short Python example called check_boundary(), which shows a reminder when someone uses "friend" mode or chats for 15 minutes or more.
+
+The README is split into clear parts so it is easy to scan: Summary, Data sources and AI methods, Challenges, What next?, and Acknowledgments. I did not collect real user data or scrape live websites. Instead, I used course prompts, general wellbeing guides, and AI-drafted text that I read and checked myself. In Challenges, I explain that basic timers are easy to skip, cannot help in a crisis, and still carry privacy risks or bots that always agree.
+
+In What next?, I outline an idea for a polite pop-up inside a chat app that asks users to take a break and shares local help links. Building that version would take clearer writing, safety testing, privacy-first coding, and input from counselors, everyday users, and privacy experts. I also added simple steps to paste the finished README into GitHub and save it so the project is ready for review.
 
 ## Background
 
