@@ -28,7 +28,7 @@ users/ student: honesy limits with no fake feelings
 lonely people
 friends 
 
-![robot and woman sitting across from each other at a cafe table](chatbot-friend.png)
+![robot and woman sitting across from each other at a cafe table](0_sgXgIFKCb3ry6-UB.png)
 
 def check_boundry (minutes: int, mode: str) -> str: 
  if mode=="friends" or minutes >= 15: 
